@@ -33,7 +33,7 @@ Utilizar el Gateway para exponer un único punto de entrada a los clientes y pro
 
 Contenerizar con Docker para que el equipo pueda ejecutar toda la aplicación sin configurar nada complicado.
 
-## Cambios en el codigo
+## TODO
 En los archivos pom.xml se modificaron aquellas dependencias que estaban agregando librerías propias de Spring MVC (las cuales traen Tomcat de forma implícita). Esto causaba errores en el Gateway.
 
 Lo que se hizo fue ajustar dependencias que importaban spring-boot-starter-web, ya que este starter siempre trae Tomcat.
